@@ -1,0 +1,36 @@
+name: Version acceptée par le serveur
+
+# Échoue (donc e-mail de GitHub) si la dernière version publiée est refusée aux clients.
+on:
+  release:
+    types: [published]
+  schedule:
+    - cron: "17 */6 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/release-check.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Demander au serveur de licence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name | sed 's/^v//')
+          corps="{\"token\":\"controle-de-version\",\"device_id\":\"controleversion0\",\"app_version\":\"$version\",\"integrity\":{}}"
+          reponse=$(curl -sS --retry 4 --retry-all-errors -m 20 -H 'Content-Type: application/json' -d "$corps" \
+            https://encoikswoojgqilbdkwy.supabase.co/functions/v1/license/check)
+          echo "Version $version : $reponse"
+          # integrity_failed = version connue (aucune empreinte envoyée ici) ; « Token inconnu » = acceptée
+          case "$reponse" in
+            *integrity_failed*|*"Token inconnu"*) echo "Version autorisée" ;;
+            *update_required*) echo "::error::La version $version est refusée aux clients : l'enregistrer (npm run register-release)"; exit 1 ;;
+            *) echo "::error::Réponse inattendue du serveur de licence"; exit 1 ;;
+          esac
