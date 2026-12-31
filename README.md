@@ -1,184 +1,176 @@
 <p align="center">
-  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/logo_2.png?raw=true" alt="AppsMobs" width="120" />
+  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/logo_2.png?raw=true" alt="AppsMobs logo" width="110" />
+</p>
+
+<h1 align="center">AppsMobs</h1>
+
+<p align="center">
+  <strong>Automate Android phones from your Windows PC.</strong><br />
+  See their screens, control them, and let scripts do the repetitive taps. With Python, with blocks, or with your own AI.
 </p>
 
 <p align="center">
-  <strong>🚀 Build once. Automate anything.</strong>
+  <a href="https://github.com/AppsMobs/AppsMobs/releases/latest"><img src="https://img.shields.io/github/v/release/AppsMobs/AppsMobs?label=Download&color=8b5cf6" alt="Latest release" /></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6" alt="Windows 10 and 11" />
+  <img src="https://img.shields.io/badge/Android-no%20root-3DDC84" alt="Android, no root" />
+  <img src="https://img.shields.io/badge/Python-scripts-3776AB?logo=python&logoColor=white" alt="Python scripts" />
+  <a href="https://discord.gg/yzEkPE8YNd"><img src="https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 <p align="center">
-  <em>When APIs fail, vision works. Visual automation for real Android devices.</em>
+  <a href="https://github.com/AppsMobs/AppsMobs/releases/latest"><strong>Download</strong></a> ·
+  <a href="https://www.appsmobs.com/en/docs">Documentation</a> ·
+  <a href="https://www.appsmobs.com/en/docs/functions">Functions</a> ·
+  <a href="https://www.appsmobs.com/en/pricing">Pricing</a> ·
+  <a href="https://www.appsmobs.com">Website</a>
 </p>
 
 <p align="center">
-  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/tool.png?raw=true" alt="AppsMobs overview" width="800" />
+  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/screenshots/dashboard.webp?raw=true" alt="AppsMobs dashboard: connected devices, running scripts and errors" width="900" />
 </p>
+
+## 🆕 What's new
+
+| Version | Highlights |
+|---|---|
+| **1.2.18** | **A proxy for each device**: HTTP, HTTPS or SOCKS5, with a test button. Nothing to install on the phone. |
+| **1.2.17** | Clearer sign-in messages, and app copies that follow screen rotation. |
+| **1.2.16** | **New Playground**: redesigned block editor and searchable Help panel. **App clones** now use the copies already on your phone. |
+| **1.2.14** | All phone windows open together, with a new **Auto** quality that keeps phones cooler. |
+| **1.2.12** | **Free plan**, Vision AI detection in every plan, and better support for tablets and landscape screens. |
+
+Full notes are on the [Releases](https://github.com/AppsMobs/AppsMobs/releases) page.
+
+## ✨ Features
+
+### 📱 Control your phones
+
+Connect phones over USB or Wi-Fi, and emulators too. Watch the screen live, tap, swipe and type with your mouse and keyboard, or send the same action to several devices at once.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat&logo=windows" alt="Windows" />
-  <img src="https://img.shields.io/badge/Android-ADB%20%2B%20scrcpy-3DDC84?style=flat&logo=android" alt="Android" />
-  <img src="https://img.shields.io/badge/Python-Scripts%20%2B%20Vision%20AI-3776AB?style=flat&logo=python" alt="Python" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-YOLO%20v8-FF6F00?style=flat&logo=tensorflow" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/YOLO-Object%20Detection-00A8FF?style=flat&logo=pytorch" alt="YOLO" />
+  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/screenshots/control.webp?raw=true" alt="Live phone screen with quick settings" width="800" />
 </p>
 
----
+### 🧩 Build without code
 
-## 📖 What is AppsMobs?
-
-**AppsMobs** is a Windows desktop application that lets you **control and automate Android devices** from your PC. It brings everything into one tool: multi-device screen streaming (scrcpy), **Python scripts**, a **No-Code block editor**, an **AI pack** so Claude, Grok or ChatGPT can write your scripts, and **Vision AI (YOLO)** to detect on-screen elements and click them automatically.
-
-> **In short:** Android automation (scripts + vision AI) — all running locally on your machine, with no mandatory cloud subscription to run your automations.
-
----
-
-## ✨ Key Features
-
-### 📱 Multi-Device Control
-
-- Connect **1 to 10 Android devices** at once (depending on your plan).
-- **Real-time screen streaming** (scrcpy) for each device.
-- Manual actions: tap, swipe, type, navigate.
-- Centralized dashboard to manage all devices from one window.
+Stack blocks: open an app, wait for an image, repeat, tap. AppsMobs writes the Python next to them as you go. You can switch to code at any time.
 
 <p align="center">
-  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/dashboard.png?raw=true" alt="AppsMobs dashboard" width="700" />
+  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/screenshots/editor.webp?raw=true" alt="Block editor with the generated Python script" width="800" />
 </p>
 
-### 🐍 Python Scripts & 100+ Functions
+### 🐍 Or write Python
 
-- Full **Python script editor** with syntax highlighting and autocomplete.
-- **100+ built-in functions** for automation: `tap`, `swipe`, `wait`, `screenshot`, `read_text`, `input_text`, image find & click, loops, conditions, and more.
-- Run the same script on one or multiple devices.
-- Save and reuse scripts across projects.
+Every function is ready to use, with no import. The Help panel lets you search them, read an example and insert it in one click.
 
-**Example functions:**
+```python
+open_app("com.example.app")
 
-| Category       | Examples |
-|----------------|----------|
-| 👆 Touch       | `tap(x, y)`, `swipe(x1, y1, x2, y2)`, `long_press(x, y)` |
-| ⏱️ Wait        | `wait(seconds)`, `wait_until_image("button.png")` |
-| 📸 Screen      | `screenshot()`, `read_text(region)`, `image_exists("icon.png")` |
-| 🎯 Find & click | `click_image("button.png")`, `find_image_and_click("reward.png")` — searches the screen for an image and clicks it |
-| ⌨️ Input       | `input_text("hello")`, `press_back()`, `press_home()` |
-| 🤖 Vision AI   | `smart_detect(["classe"], model="Projet")`, `smart_click(["classe"], model="Projet")`, `detect_screen(model="Screens")`, `wait_screen("menu", model="Screens")` |
+if tap_image("start.png", timeout=15):
+    log("Started")
+    random_wait(1, 2)
+    tap_text("Continue")
+else:
+    log("Start button not found")
+```
+
+| To do this | Use |
+|---|---|
+| Touch the screen | `tap`, `long_press`, `swipe`, `drag`, `pinch_out` |
+| Find an image | `tap_image`, `wait_image`, `image_visible`, `scroll_to_image` |
+| Find a text | `tap_text`, `wait_text`, `ocr_screen` |
+| Type and navigate | `type_text`, `press_back`, `press_home` |
+| Manage apps | `open_app`, `close_app`, `install_app` |
+| Recognize objects | `smart_detect`, `smart_click`, `wait_screen` |
 
 <p align="center">
-  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/editor.png?raw=true" alt="Script editor" width="700" />
+  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/screenshots/help.webp?raw=true" alt="Help panel open on the tap_image function" width="800" />
 </p>
 
-### 🧩 No-Code Block Editor
+### 👁️ Vision AI
 
-- **Visual automation** without writing code: drag-and-drop blocks to build workflows.
-- Blocks map to the same actions as the script API (tap, swipe, wait, conditions, loops).
-- Ideal for beginners or quick one-off automations.
-- Export block workflows to Python when you need to tweak or scale.
-
-### 👁️ Vision AI (YOLO)
-
-- **Train your own YOLO models** inside AppsMobs: annotate images, train, and run inference.
-- **Real-time detection** on the device screen: detect buttons, rewards, UI elements, and click them automatically.
-- When UI selectors or coordinates change, vision keeps working — no fragile XPath or pixel positions.
-- Perfect for games, testing, and dynamic interfaces.
+Teach AppsMobs to find objects or recognize screens, even when they move or change size. It takes four steps, all inside the app: **capture, annotate, train, test**. Everything runs on your PC.
 
 <p align="center">
-  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/visionAI.png?raw=true" alt="Vision AI" width="700" />
+  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/screenshots/vision.webp?raw=true" alt="Vision AI finding coins and chests on a live screen" width="800" />
 </p>
 
-### 🎮 Device Control
+### 👥 App clones
 
-- Control **one or multiple devices at once** from the app: power off, volume up/down, brightness, **Home**, **Back**, Recent apps.
-- Direct actions per device: tap, swipe, type.
-- Real-time screen view per device for monitoring and manual intervention.
+Run several copies of an app on one phone, each in its own window with its own scripts. AppsMobs finds the copies you already made with an app cloner. The limit is your phone's memory.
 
 <p align="center">
-  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/control.png?raw=true" alt="Device control" width="700" />
+  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/screenshots/clones.webp?raw=true" alt="App clones page" width="800" />
 </p>
 
-### 🤖 Write Scripts with Your Own AI
+### 🌐 A proxy for each device
 
-- AppsMobs has no built-in assistant and never asks for an API key.
-- Instead, the **AppsMobs AI pack** teaches the app and **every function** (exact signatures, script rules) to the AI you already use: **Claude, Grok, ChatGPT, Gemini**.
-- Describe what you want in plain words (e.g. *"Tap the green button, wait 5 seconds, then swipe up"*), then paste the script into the Playground.
-- Get the pack from the Playground (**Write it with Claude or Grok** card) or from the [AI pack guide](https://appsmobs.com/en/docs/ai-pack). A ready-made **Claude Skill** is also available.
-
-### ⏰ Scheduled Tasks & Device Pool
-
-- **Schedule scripts** to run at intervals (e.g. every 5 minutes) or at a fixed time.
-- **Device pool**: assign devices to tasks; the scheduler runs the right script on the right device in order.
-- Optional **state saving** to resume after a crash or restart.
-
----
-
-## 💡 Why AppsMobs?
-
-| Strength | Description |
-|----------|-------------|
-| **🔗 All-in-one** | ADB, scrcpy, Python, block editor, and Vision AI in a single Windows app — no need to wire multiple tools together. |
-| **🏠 Local first** | Scripts and Vision AI run on your PC; execution does not depend on a cloud service. |
-| **🔧 Flexible** | Use Python for power users, blocks for no-code, and your own AI (with the AppsMobs pack) to write either. |
-| **👁️ Vision when it matters** | When APIs or UI trees fail, vision-based detection still finds and clicks the right elements. |
-| **✨ No watermark** | Paid plans (including Starter) ship without watermarks on your automations. |
-
----
-
-## 🎯 Use Cases
-
-| Use case | Description |
-|----------|-------------|
-| **📋 Repetitive tasks** | Automate the same taps, forms and checks you do every day on your phone. |
-| **🎮 Mobile games** | Resource farming, repetitive loops, multi-account management. |
-| **🧪 QA & testing** | Run the same scenario across several devices; schedule overnight runs. |
-| **👥 Multi-account** | Control multiple devices or accounts from one PC with one dashboard. |
-
----
-
-## 💳 Pricing
-
-| Plan | Price/month | Devices | Scripts | Vision AI | RL Training | Support |
-|------|-------------|---------|---------|-----------|-------------|---------|
-| **Starter** | €9 | 1 | Unlimited | No | No | Community |
-| **Basic** | €19 | 2 | Unlimited | No | No | Email 48h |
-| **Pro** | €49 | 5 | Unlimited | Yes | No | Priority 48h |
-| **Ultimate** | €79 | 10 | Unlimited | Yes | Yes | Priority 24h |
-
-- Discounts for **3, 6, or 12 months** (see [appsmobs.com](https://appsmobs.com/shop).
-- **Enterprise** — Custom (unlimited devices, on-premise, dedicated support).
-
-*Prices are indicative; confirm on [appsmobs.com](https://appsmobs.com).*
-
----
-
-## 📥 Installation & Setup
-
-1. **Download** the latest release from [Releases](https://github.com/AppsMobs/AppsMobs/releases).
-2. **Run** `AppsMobs-Setup-x64.exe` (installer) or `AppsMobs-Portable-x64.exe`.
-3. **Connect** your Android device(s) via USB and enable **USB debugging**.
-4. **Open** AppsMobs and follow the setup to connect your devices.
-
-**Requirements:** Windows 10/11 (64-bit), Android device(s) with USB debugging enabled.
+Give each phone its own HTTP, HTTPS or SOCKS5 proxy, with no root. Test it first to see the exit IP, the city and the response time. Apps that follow the Android system proxy use it; some apps connect directly and do not.
 
 <p align="center">
-  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/setup.png?raw=true" alt="Setup" width="600" />
+  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/screenshots/proxy.webp?raw=true" alt="Device proxy window after a successful test" width="600" />
 </p>
 
----
+### ⏰ Scheduled scripts
 
-## 🔗 Links
-
-| Link | URL |
-|------|-----|
-| **🌐 Website** | [appsmobs.com](https://appsmobs.com) |
-| **📚 Documentation** | [appsmobs.com/docs](https://appsmobs.com/en/docs) |
-| **📦 Releases** | [GitHub Releases](https://github.com/AppsMobs/AppsMobs/releases) |
-
----
+Run a script every 30 minutes, every morning or on a given date, on one device or on any free one. Tasks run while AppsMobs is open.
 
 <p align="center">
-  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/Logo.png?raw=true" alt="AppsMobs" width="48" />
-  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/logo_3.png?raw=true" alt="AppsMobs" width="48" />
+  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/screenshots/automation.webp?raw=true" alt="Scheduled tasks and the next 24 hours" width="800" />
 </p>
 
+### 🤖 Scripts written by your own AI
+
+AppsMobs never asks for an API key. Your usual AI learns the real functions in one of two ways:
+
+- **[MCP server](https://www.appsmobs.com/en/docs/mcp)**: add `https://www.appsmobs.com/mcp` to Claude, ChatGPT, Codex or Cursor. The AI looks up the documentation and checks its script before giving it to you.
+- **[AI pack](https://www.appsmobs.com/en/docs/ai-pack)**: one text to paste into any AI, or a ready-made Claude Skill.
+
+### 📋 Clear logs
+
+Follow every script on every device in one console, with filters, search and export.
+
 <p align="center">
-  <strong>📄 License</strong> — See <a href="LICENSE">LICENSE</a>.
+  <img src="https://github.com/AppsMobs/AppsMobs/blob/main/assets/screenshots/console.webp?raw=true" alt="Console with live logs" width="800" />
 </p>
+
+<p align="center"><sub>Screenshots show the real interface with sample data.</sub></p>
+
+## 🚀 Get started
+
+1. **[Download the latest release](https://github.com/AppsMobs/AppsMobs/releases/latest)**: `AppsMobs-Setup-<version>-x64.exe` to install it, or the `Portable` file to run it directly.
+2. Windows may show "Windows protected your PC", because the installer is not signed yet. Click **More info**, then **Run anyway**.
+3. Turn on **USB debugging** on your phone and plug it in. It appears on the Dashboard.
+4. Open the **Playground** and run your first script.
+
+**You need** Windows 10 or 11 (64-bit) and an Android phone or an emulator.
+
+📘 Step-by-step guide: [English](https://github.com/AppsMobs/AppsMobs/blob/main/AppsMobs%20Getting%20Started%20Guide%20-%20EN.md) · [Français](https://github.com/AppsMobs/AppsMobs/blob/main/Appsmobs%20Guide%20de%20prise%20en%20main%20-%20FR.md)
+
+🎮 Example: [block puzzle](https://github.com/AppsMobs/AppsMobs/tree/main/games/block-puzzle), with the script, annotated screens and a trained model.
+
+## 💳 Plans
+
+| | Free | Player | Pro | Farm |
+|---|---|---|---|---|
+| **Per month** | €0 | €9 | €24 | €49 |
+| **Per year** | €0 | €90 | €240 | €490 |
+| **Devices at the same time** | 1 | 3 | 10 | 30 |
+| **PCs** | 1 | 1 | 1 | 3 |
+| **Script run time** | 1 h per day | Unlimited | Unlimited | Unlimited |
+| **Vision AI with provided models** | ✓ | ✓ | ✓ | ✓ |
+| **Train your own models** | – | ✓ | ✓ | ✓ |
+| **Scheduler** | – | ✓ | ✓ | ✓ |
+| **Device pools** | – | – | ✓ | ✓ |
+| **Support** | Community | Email, 48 h | Priority, 48 h | Priority, 24 h |
+
+No watermark on any plan. Pro has a 7-day free trial. Current prices are on the [pricing page](https://www.appsmobs.com/en/pricing).
+
+## 💬 Help
+
+- Questions: [Discord](https://discord.gg/yzEkPE8YNd)
+- Something not working: [troubleshooting](https://www.appsmobs.com/en/docs/troubleshooting)
+
+You are responsible for what you automate: follow the rules of the apps you use.
+
+<p align="center"><sub>See <a href="https://github.com/AppsMobs/AppsMobs/blob/main/LICENSE">LICENSE</a>.</sub></p>

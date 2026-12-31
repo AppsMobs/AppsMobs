@@ -1,6 +1,6 @@
 # AppsMobs — Guide de prise en main
 
-> Mis à jour le 14 novembre 2026. La version complète, avec captures de l'appli et vidéos, est sur le site : **https://appsmobs.com/fr/docs**
+> Mis à jour le 31 décembre 2026. La version complète, avec captures de l'appli et vidéos, est sur le site : **https://appsmobs.com/fr/docs**
 
 Ce guide t'amène de l'installation à ton premier script automatique. Compte environ 30 minutes la première fois.
 
@@ -102,6 +102,13 @@ Le PC et le téléphone doivent être sur le **même réseau Wi-Fi**. Au Tableau
 
 Démarre ton instance, vérifie que la connexion ADB locale est activée dans ses réglages, puis ouvre le Tableau de bord : l'émulateur apparaît sous un nom du type `emulator-5554`, étiqueté **Émulateur**. Rien à saisir.
 
+### Un proxy pour l'appareil (facultatif)
+
+Sur le Tableau de bord, clique sur l'appareil, puis sur **Ajouter un proxy**. Saisis ton propre proxy HTTP, HTTPS ou SOCKS5, clique sur **Tester**, puis sur **Enregistrer et appliquer**. Rien ne s'installe sur le téléphone.
+
+- Les applis qui suivent le proxy système d'Android passent par lui (navigateur et la plupart des applis). Certaines se connectent directement et ne l'utilisent pas.
+- Clique sur **Retirer** avant de débrancher l'appareil, sinon il peut perdre l'accès à Internet jusqu'à sa reconnexion à AppsMobs.
+
 ---
 
 ## 5. Le tour de l'interface
@@ -113,11 +120,12 @@ La barre latérale de gauche est rangée en deux groupes.
 - **Tableau de bord** : appareils connectés et libres, scripts en cours, plantages des dernières 24 h. Tu peux y lancer un script en le glissant sur un appareil.
 - **Contrôle** : choisis un ou plusieurs appareils, vois leur écran en direct, touche, balaie, tape du texte, règle le Wi-Fi ou le volume, lance un script sur plusieurs appareils à la fois.
 - **Automatisation** : la planification des scripts. Cette section s'active dans **Paramètres** (**Activer l'automatisation**).
+- **Clones** : plusieurs copies d'une appli sur un même téléphone, chacune dans sa fenêtre avec ses scripts. AppsMobs trouve les copies déjà installées avec un cloneur d'applis : coche-les, puis clique sur **Ajouter**.
 
 **Créer**
 
 - **Playground** : l'éditeur de scripts, en mode **Code** ou **Blocs**.
-- **Vision IA** : entraîne un modèle qui reconnaît des objets ou des écrans (à partir de l'offre Pro).
+- **Vision IA** : entraîne un modèle qui reconnaît des objets ou des écrans (incluse dès l'offre Gratuit avec les modèles fournis ; entraîner ses propres modèles dès Joueur).
 - **Console** : les journaux de l'appli, du planificateur et de chaque script, avec filtres et export.
 
 En bas : **Paramètres** (langue, qualité de l'écran en direct, dossiers, licence, mises à jour) et **Profil** (ton compte, ta licence, ton code de parrainage, la liaison Discord).
@@ -199,7 +207,7 @@ AppsMobs n'a **pas d'assistant intégré** et ne demande **jamais de clé API**.
 
 ## 9. Vision IA
 
-*À partir de l'offre Pro.* Apprends au bot à trouver des objets ou à reconnaître l'écran, sans dépendre des coordonnées ni de la résolution.
+*Incluse dès l'offre Gratuit avec les modèles fournis ; entraîner ses propres modèles dès l'offre Joueur.* Apprends au bot à trouver des objets ou à reconnaître l'écran, sans dépendre des coordonnées ni de la résolution.
 
 | Type de projet | La question | Dans un script |
 |---|---|---|
@@ -224,7 +232,7 @@ Détail : **https://appsmobs.com/fr/docs/vision-ai**
 
 ## 10. Planifier des scripts
 
-*À partir de l'offre Basic.* Active **Automatisation** dans les Paramètres, puis **Nouvelle tâche** : choisis **quel script**, **quand** (toutes les 30 minutes, chaque jour à 8 h…) et **sur quels appareils** (n'importe lequel de libre, avec rotation possible, ou des appareils précis).
+*À partir de l'offre Joueur.* Active **Automatisation** dans les Paramètres, puis **Nouvelle tâche** : choisis **quel script**, **quand** (toutes les 30 minutes, chaque jour à 8 h…) et **sur quels appareils** (n'importe lequel de libre, avec rotation possible, ou des appareils précis).
 
 À savoir :
 
@@ -238,18 +246,22 @@ Détail : **https://appsmobs.com/fr/docs/scheduling-and-pools**
 
 ## 11. Offres et licence
 
-| | Starter | Basic | Pro | Ultimate | Enterprise |
+| | Gratuit | Joueur | Pro | Ferme | Entreprise |
 |---|---|---|---|---|---|
-| Appareils en même temps | 1 | 2 | 5 | 10 | illimité |
+| Prix | 0 € | 9 € / mois ou 90 € / an | 24 € / mois ou 240 € / an | 49 € / mois ou 490 € / an | sur devis |
+| Appareils en même temps | 1 | 3 | 10 | 30 | illimité (30+) |
+| PC | 1 | 1 | 1 | 3 | selon contrat |
+| Vision IA avec les modèles fournis | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Entraîner ses propres modèles | — | ✓ | ✓ | ✓ | ✓ |
 | Planificateur | — | ✓ | ✓ | ✓ | ✓ |
-| Pools d'appareils et support prioritaire | — | — | ✓ | ✓ | ✓ |
-| Vision IA | — | — | ✓ | ✓ | ✓ |
-| Entraînement par renforcement | — | — | — | ✓ | ✓ |
+| Pools d'appareils | — | — | ✓ | ✓ | ✓ |
+| Support | communauté | e-mail 48 h | prioritaire 48 h | prioritaire 24 h | dédié |
 
 - Dans toutes les offres : scripts et exécutions illimités, éditeur en blocs, **aucun filigrane**.
-- **Essai gratuit de 7 jours** sur chaque offre : rien n'est prélevé avant le 8e jour, annulable à tout moment.
+- L'offre **Gratuit** est limitée à **1 heure d'exécution de scripts par jour** (remise à zéro à minuit). Les offres payantes se prennent pour **1 mois** ou **12 mois** (12 mois = 2 mois offerts).
+- **Essai gratuit de 7 jours** sur Pro : rien n'est prélevé avant le 8e jour, annulable à tout moment.
 - Paiement par PayPal, carte ou crypto, avec une facture pour chaque paiement. Prix actuels : **https://appsmobs.com/fr/pricing**
-- Une licence = **un PC**. Le nombre de ta formule (1, 2, 5 ou 10) est le nombre de téléphones que ce PC pilote en même temps. Pour changer de PC, écris au support.
+- Une licence = **un PC** (sauf Ferme : **3 PC**). Le nombre de ta formule (1, 3, 10 ou 30) est le nombre de téléphones pilotés en même temps. Pour changer de PC, écris au support.
 - Changer d'offre : tes jours restants sont convertis à valeur égale.
 
 ---
