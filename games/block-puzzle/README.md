@@ -2,7 +2,7 @@
 
 One message to Claude, and it labeled the screens, trained the model and wrote the script. This is the result, free to use:
 
-- the **script** that picks the moves (`script/block_puzzle.py`)
+- the **script** that picks the moves ([`block_puzzle.py`](block_puzzle.py))
 - the **trained Vision AI model** (`block_puzzle/models/v2`)
 - **38 labeled screens**, so you can train your own version (`block_puzzle/images` and `block_puzzle/labels`)
 
@@ -19,7 +19,7 @@ Our best run went past 860,000 points on a real phone.
 
 1. Download [the AppsMobs repository as a ZIP](https://github.com/AppsMobs/AppsMobs/archive/refs/heads/main.zip), unzip it and open `games/block-puzzle`.
 2. Copy the `block_puzzle` folder into `Documents\AppsMobs\VisionProjects`.
-3. Copy `script/block_puzzle.py` into `Documents\AppsMobs\Scripts`.
+3. Copy `block_puzzle.py` into `Documents\AppsMobs\Scripts`.
 4. Connect your phone to AppsMobs, open the game and start a round.
 5. In AppsMobs, open `block_puzzle.py` and run it on your phone.
 
