@@ -1,0 +1,43 @@
+{
+  "version": "v2",
+  "task": "detect",
+  "created": "2026-12-29T12:21:15",
+  "classes": [
+    {
+      "name": "board"
+    },
+    {
+      "name": "block"
+    },
+    {
+      "name": "piece"
+    }
+  ],
+  "imgsz": 640,
+  "formats": {
+    "portrait": [
+      640,
+      384
+    ]
+  },
+  "size": "s",
+  "arch": "yolox",
+  "epochs": 15,
+  "images": {
+    "train": 302,
+    "val": 76
+  },
+  "metrics": {
+    "map50": 0.9996,
+    "map": 0.9779,
+    "precision": 1.0,
+    "recall": 1.0,
+    "per_class": {
+      "board": 1.0,
+      "block": 0.999,
+      "piece": 0.9346
+    }
+  },
+  "duration": 207,
+  "device": "cuda"
+}

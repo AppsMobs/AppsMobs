@@ -1,0 +1,21 @@
+{
+  "name": "Block Puzzle",
+  "classes": [
+    {
+      "name": "board",
+      "color": "#22c55e"
+    },
+    {
+      "name": "block",
+      "color": "#a78bfa"
+    },
+    {
+      "name": "piece",
+      "color": "#f59e0b"
+    }
+  ],
+  "created": "2026-12-28T18:42:39.000Z",
+  "updated": "2026-12-29T12:52:19.000Z",
+  "type": "detect",
+  "activeModel": "v2"
+}
