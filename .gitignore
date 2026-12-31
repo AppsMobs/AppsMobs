@@ -16,3 +16,7 @@
 !website/public/
 !website/public/assets/
 !website/public/assets/*
+
+# Free game examples: script + trained Vision AI model, one folder per game
+!games/
+!games/**
